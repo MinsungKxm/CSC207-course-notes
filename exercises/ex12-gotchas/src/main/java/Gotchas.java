@@ -40,15 +40,14 @@ public class Gotchas {
    * @param grid a 2-D array
    * @return a copy whose inner arrays are also copies (nothing shared with grid)
    */
-  public static int[][] deepCopy(int[][] grid) {
-    // TODO: build a new outer array and copy EACH inner array too, so that
-    //       nothing is shared with `grid`.
-    int[][] copy = new int[grid.length][];
-    for(int i = 0; i < grid.length; i++){
-      copy[i] = grid[i].clone();
-    }
-    return grid.clone();
-  }
+
+    public static int[][] deepCopy(int[][] grid) {
+        int[][] copy = new int[grid.length][];
+        for (int i = 0; i < grid.length; i++) {
+          copy[i] = grid[i].clone();
+        }
+        return copy;
+      }  
 
   /**
    * Returns whether two Integers represent the same int value (Chapter 5.3:
